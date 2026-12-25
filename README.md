@@ -1,11 +1,11 @@
 <h1 align="center">Hi there, I’m Nagham Morcos 👩‍💻🎶</h1>
 <p align="center">
-   Computer Engineering Student @ USEK • Future Full-Stack Engineer • Qanun Player
+   Computer Engineering Student @ USEK • Qanun Player
 </p>
 
 ## 🚀 About Me
 - 📍 Based in Lebanon 🇱🇧  
-- 🎓 Studying Computer Engineering at Holy Spirit University of Kaslik (ABET-accredited)  
+- 🎓 Bachelor’s Degree in Computer Engineering from Holy Spirit University of Kaslik (USEK), ABET-accredited. 
 - 💻 Learning Full-Stack: PHP, MySQL, JavaScript, React  
 - 🔍 Researching eye-tracking (SPUs vs. Sony + YOLO) for hands-free control  
 - 🎵 Passionate qanun player
