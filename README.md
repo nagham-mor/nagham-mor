@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I’m Nagham Morcos 👩‍💻🎶</h1>
 <p align="center">
-   Computer Engineering Student @ USEK • Qanun Player
+   Computer Engineer • Qanun Player
 </p>
 
 ## 🚀 About Me
